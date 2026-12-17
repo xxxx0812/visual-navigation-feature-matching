@@ -1,0 +1,84 @@
+{
+  "smoke": false,
+  "repeats": 3,
+  "max_side": 640,
+  "threads": 4,
+  "resume": false,
+  "scenes": [
+    "bark",
+    "bikes",
+    "boat",
+    "graf",
+    "leuven",
+    "trees",
+    "ubc",
+    "wall"
+  ],
+  "targets": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "conditions": [
+    [
+      "clean",
+      0.0
+    ],
+    [
+      "gamma",
+      0.5
+    ],
+    [
+      "gamma",
+      0.75
+    ],
+    [
+      "gamma",
+      1.5
+    ],
+    [
+      "gamma",
+      2.0
+    ],
+    [
+      "blur",
+      1.0
+    ],
+    [
+      "blur",
+      2.0
+    ],
+    [
+      "blur",
+      3.0
+    ],
+    [
+      "blur",
+      4.0
+    ]
+  ],
+  "methods": [
+    "ORB",
+    "SuperPoint"
+  ],
+  "main_budget": 1024,
+  "ablation_budgets": [
+    256,
+    512,
+    1024
+  ],
+  "precision_threshold_px": 3,
+  "homography_success_threshold_px": 3,
+  "matching": "mutual nearest neighbor, no distance threshold",
+  "photometric_changes": "target image only",
+  "device": "CPU",
+  "timing": "median of repeated calls; reference features reused across targets; pair time includes both extraction times",
+  "ablation": "truncate common 1024-candidate feature pool; no inference speed-up claimed",
+  "python": "3.12.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.5.1+cpu",
+  "numpy": "1.26.4",
+  "opencv": "4.10.0"
+}
