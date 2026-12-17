@@ -1,0 +1,71 @@
+{
+  "superpoint_commit": "1fda796addba9b6f8e79d586a3699700a86b1cea",
+  "downloaded_utc": "2026-11-19T15:39:51.813893+00:00",
+  "assets": {
+    "demo_superpoint.py": {
+      "url": "https://raw.githubusercontent.com/magicleap/SuperPointPretrainedNetwork/1fda796addba9b6f8e79d586a3699700a86b1cea/demo_superpoint.py",
+      "bytes": 29767,
+      "sha256": "613706ae7e9ce3fbc2cfe042fc3f37d739838cc2e1dc8ddd08f8ec037765df04"
+    },
+    "superpoint_v1.pth": {
+      "url": "https://raw.githubusercontent.com/magicleap/SuperPointPretrainedNetwork/1fda796addba9b6f8e79d586a3699700a86b1cea/superpoint_v1.pth",
+      "bytes": 5206086,
+      "sha256": "52b6708629640ca883673b5d5c097c4ddad37d8048b33f09c8ca0d69db12c40e"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/magicleap/SuperPointPretrainedNetwork/1fda796addba9b6f8e79d586a3699700a86b1cea/LICENSE",
+      "bytes": 7014,
+      "sha256": "a79449584867091af048b81d4b8fa3a0e2cfa724ccf994a5873dea8c073d9266"
+    },
+    "DataREADME": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/DataREADME",
+      "bytes": 2386,
+      "sha256": "e18dcbb91d912302281bf789bb027819255d6c1fa4b41fc7323d95a503771820"
+    },
+    "bark": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/bark.tar.gz",
+      "bytes": 5941281,
+      "sha256": "f631c09a0f43fc1e092203f32f8f27e2e43e59b524918255d45474c50c91ea4f"
+    },
+    "bikes": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/bikes.tar.gz",
+      "bytes": 7366360,
+      "sha256": "3b95c49accadfd71e63c2fa0f7602abcbadd87d7f53ff54eb1efb15210d19e0c"
+    },
+    "boat": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/boat.tar.gz",
+      "bytes": 2160047,
+      "sha256": "6e5721f37fbf9c3e974fd05935a42c1670f3e71aa3e5b218807ea046a068c603"
+    },
+    "graf": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/graf.tar.gz",
+      "bytes": 8414417,
+      "sha256": "999871b945ee968a00a0d5f9af957d1382fb9dae1511cdee9553366817b53b5b"
+    },
+    "leuven": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/leuven.tar.gz",
+      "bytes": 6739237,
+      "sha256": "9b1ade6e64e5b27eee43463ff8f9ad2bd2f9c6911666e93de2634f3a5c0fe5dc"
+    },
+    "trees": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/trees.tar.gz",
+      "bytes": 10935162,
+      "sha256": "04a39f201bffbc5035a560136fb37d2b36ecaa1532113eebfb113c90b5327f5d"
+    },
+    "ubc": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/ubc.tar.gz",
+      "bytes": 3805484,
+      "sha256": "26ab4ac94c8d0b2ded66c3bfaeb3f12589ec33005e5b4d5fcba4639f5b6e5414"
+    },
+    "wall": {
+      "url": "https://www.robots.ox.ac.uk/~vgg/research/affine/det_eval_files/wall.tar.gz",
+      "bytes": 9991441,
+      "sha256": "3cb3df75f40471f093adf6647d13df6a9f4312f7a222fc591d03f6c08e086344"
+    }
+  },
+  "compatibility_edits": [
+    "torch.load weights_only=True",
+    "grid_sample align_corners=True (legacy convention)"
+  ],
+  "compatibility_sha256": "c739f0e8f9fe82cb1147e3d00c5a9302147af4622676ad2019d6a566f9bb3a87"
+}

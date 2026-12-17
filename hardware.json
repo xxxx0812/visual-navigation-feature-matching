@@ -1,0 +1,8 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "os": "Windows 11 25H2 (build 26200)",
+  "ram_gb": 15.7,
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "vram_mib": 4096,
+  "experiment_device": "CPU"
+}
